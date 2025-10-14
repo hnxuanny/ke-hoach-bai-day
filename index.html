@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Tạo Kế Hoạch Bài Dạy - THPT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📘 Trình tạo Kế hoạch bài dạy THPT</h1>
+
+    <label>Lớp học:</label>
+    <select id="lop">
+      <option value="10">10</option>
+      <option value="11">11</option>
+      <option value="12">12</option>
+    </select>
+
+    <label>Môn học:</label>
+    <select id="mon">
+      <option value="Toán">Toán</option>
+      <option value="Vật lý">Vật lý</option>
+      <option value="Hóa học">Hóa học</option>
+      <option value="Ngữ văn">Ngữ văn</option>
+      <option value="Sinh học">Sinh học</option>
+    </select>
+
+    <label>Chủ đề / Bài học:</label>
+    <input type="text" id="chude" placeholder="VD: Ứng dụng của đạo hàm">
+
+    <label>Số tiết:</label>
+    <input type="number" id="sotiet" min="1" value="1">
+
+    <button onclick="taoKeHoach()">Tạo kế hoạch</button>
+
+    <div id="ketqua"></div>
+
+    <!-- Nút tải xuống file Word -->
+    <button id="downloadBtn" style="display:none;" onclick="taiFileWord()">📥 Tải kế hoạch (.docx)</button>
+  </div>
+
+  <!-- Thư viện file-saver & docx -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/docx/8.0.0/docx.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
